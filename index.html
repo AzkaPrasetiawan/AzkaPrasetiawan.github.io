@@ -1,0 +1,319 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no">
+  <meta name="description" content="Portofolio Muhammad Fathih Azka Prasetiawan - GSA Candidate">
+  <link rel="apple-touch-icon" sizes="180x180" href="img/bebek.gif">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/bebek.gif">
+  <link rel="icon" type="image/png" sizes="16x16" href="img/bebek.gif">
+  <title>Portofolio | Pras</title>
+  
+  <link rel="stylesheet" href="css/theme.min.css">
+  <link rel="stylesheet" href="css/theme.css?v=3">
+
+  <style>
+    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 300; font-display: swap; src: local(''), url('./fonts/inter-v12-latin-300.woff2') format('woff2'); }
+    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 500; font-display: swap; src: local(''), url('./fonts/inter-v12-latin-500.woff2') format('woff2'); }
+    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 700; font-display: swap; src: local(''), url('./fonts/inter-v12-latin-700.woff2') format('woff2'); }
+    
+    .lightbox-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); display: none; justify-content: center; align-items: center; z-index: 9999; cursor: zoom-out; }
+    .lightbox-overlay img { max-width: 90%; max-height: 80%; border-radius: 8px; transform: scale(0.9); transition: transform 0.3s ease; }
+    .lightbox-overlay.active { display: flex; }
+    .lightbox-overlay.active img { transform: scale(1); }
+
+    .img-grid-box { background-size: cover; background-position: center; background-repeat: no-repeat; background-color: #222; }
+
+    /* Fix batasan icon social biar gak raksasa */
+    .social-icon-wrapper { width: 45px; height: 45px; margin-bottom: 12px; display: flex; align-items: center; justify-content: center; }
+    .social-icon-wrapper img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .discord-fix { filter: brightness(0.2) opacity(0.8) !important; }
+
+    /* --- PENGAMAN HORIZONTAL SCROLL UNTUK MOBILE (INLINE) --- */
+    html, body {
+      overflow-x: hidden !important;
+      max-width: 100vw !important;
+    }
+    main {
+      overflow-x: hidden !important;
+      width: 100%;
+    }
+    @media (max-width: 991px) {
+      /* Mencegah row bootstrap jebol ke samping */
+      .skill-item .row { margin-left: 0 !important; margin-right: 0 !important; }
+      .skill-item { padding-left: 15px !important; padding-right: 15px !important; }
+    }
+  </style>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navScroll">
+
+  <nav id="navScroll" class="navbar navbar-expand-lg navbar-light fixed-top" tabindex="0">
+    <div class="container">
+      <a class="navbar-brand pe-4 fs-4" href="#top">
+        <img src="img/bebek.gif" alt="Logo" style="width: 40px;">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#top">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#intro">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#aboutme">Connect</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="w-100 overflow-hidden" id="top">
+      <div class="container position-relative">
+        <div class="col-12 col-lg-0 mt-0 h-100 position-absolute top-0 end-0 bg-cover reveal-hero-photo" 
+             style="background-image: url('img/PrasWB.webp');"></div>
+        <div class="row">
+          <div class="col-lg-7 py-vh-6 position-relative" style="z-index: 2;">
+            <h1 class="display-3 fw-bold mt-5 hero-title text-white reveal-hero-name">Muhammad Fathih Azka Prasetiawan</h1>
+            <p class="lead text-white reveal-hero-bio">"Bridging scientific logic with creative innovation to empower campus communities."</p>
+            <div class="reveal-hero-btn">
+                <a href="https://drive.google.com/drive/folders/1HCvhls_K3K6KX1KBFlsaxC9D6_CwDGKC?usp=sharing" class="btn btn-dark btn-xl shadow me-3 rounded-pill my-5 fw-bold mt-5">Download Portfolio</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="py-vh-5 pt-vh-10 w-100 overflow-hidden" id="intro">
+      <div class="container">
+        <div class="row d-flex justify-content-start">
+          <div class="col-lg-10">
+            <h2 class="display-4 fw-bold lh-1 reveal-apple">Architecting digital identities and motion design to streamline information flow across campus organizations.</h2>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        
+        <div class="col-12 border-top border-dark py-4 py-md-5 skill-item reveal-apple">
+          <div class="row d-flex justify-content-between align-items-center">
+            <div class="col-md-4 mb-3 mb-md-0">
+              <span class="h5 fw-lighter num-step d-block mb-1">01.</span>
+              <h3 class="fw-bold skill-title mb-0">Development Logic</h3>
+            </div>
+            <div class="col-md-7">
+              <p class="lead mb-0">Rooted in a PPLG (Software Engineering) vocational background, I apply systematic programming logic to manage digital platform structures and creative workflows within campus organizations.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 border-top border-dark py-4 py-md-5 skill-item reveal-apple">
+          <div class="row d-flex justify-content-between align-items-center">
+            <div class="col-md-4 mb-3 mb-md-0">
+              <span class="h5 fw-lighter num-step d-block mb-1">02.</span>
+              <h3 class="fw-bold skill-title mb-0">Motion & Branding Architecture</h3>
+            </div>
+            <div class="col-md-7">
+              <p class="lead mb-0">Expert in architecting dynamic visual identities—from motion-based assets to comprehensive event branding. I bridge technical complexity with high-impact visual storytelling using professional-grade creative suites.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 border-top border-dark py-4 py-md-5 skill-item reveal-apple">
+          <div class="row d-flex justify-content-between align-items-center">
+            <div class="col-md-4 mb-3 mb-md-0">
+              <span class="h5 fw-lighter num-step d-block mb-1">03.</span>
+              <h3 class="fw-bold skill-title mb-0">Advanced Documentation & Visual Storytelling</h3>
+            </div>
+            <div class="col-md-7">
+              <p class="lead mb-0">Highly proficient in the Canon EOS ecosystem, specializing in both DSLR and mirrorless workflows. Expertly managing end-to-end documentation for large-scale university events with a focus on high-fidelity imaging and strategic narrative capturing.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container py-vh-5" id="experience">
+      <h2 class="display-6 fw-bold mb-5 py-2 border-bottom border-dark reveal-apple">ORGANIZATION & LEADERSHIP</h2>
+      <div class="timeline-container">
+        <div class="timeline-progress-line"></div>
+        <div class="timeline-item mb-5 reveal-apple">
+          <div class="timeline-dot"></div>
+          <div class="experience-card">
+            <span class="experience-year">2026</span>
+            <h3 class="fw-bold text-white mt-2">Head of Media & Information (Kadiv Medinfo)</h3>
+            <p class="text-light opacity-75 mb-0" style="font-size: 0.95rem; line-height: 1.6;">Leading dual digital divisions for the UKM SPBA and the Biomedical Science Student Association. Orchestrating comprehensive branding strategies and streamlining publication workflows to maximize student engagement through data-driven visual narratives.</p>
+          </div>
+        </div>
+        <div class="timeline-item mb-5 reveal-apple">
+          <div class="timeline-dot"></div>
+          <div class="experience-card">
+            <span class="experience-year">2025</span>
+            <h3 class="fw-bold text-white mt-2">Coordinator of PDD & Visual Identity Lead</h3>
+            <p class="text-light opacity-75 mb-0" style="font-size: 0.95rem; line-height: 1.6;">Language Camp & PBAK Orientation. Directed end-to-end creative execution, including merchandise production and high-fidelity motion graphics, ensuring a cohesive digital presence for the entire committee.</p>
+          </div>
+        </div>
+        <div class="timeline-item mb-5 reveal-apple">
+          <div class="timeline-dot"></div>
+          <div class="experience-card">
+            <span class="experience-year">2024</span>
+            <h3 class="fw-bold text-white mt-2">PDD Committee | Saintek Newcomers Festival</h3>
+            <p class="text-light opacity-75 mb-0" style="font-size: 0.95rem; line-height: 1.6;">DEMA Faculty of Science & Technology. Represented the Biomedical Science department to manage digital publications and visual assets, leveraging multimedia skills to welcome new students</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="py-vh-5 w-100 overflow-hidden" id="aboutme">
+      <div class="container">
+        <div class="row d-flex justify-content-between align-items-center">
+          <div class="col-lg-6">
+            <div class="row gx-2 gy-2 d-flex align-items-stretch">
+              <div class="col-12 reveal-apple"><div class="shadow-lg ratio ratio-16x9 rounded-4 img-grid-box mb-2" style="background-image: url('img/pbak2.webp');"></div></div>
+              <div class="col-6 reveal-apple"><div class="shadow ratio ratio-1x1 rounded-4 img-grid-box" style="background-image: url('img/pbak1.webp');"></div></div>
+              <div class="col-6 reveal-apple"><div class="shadow ratio ratio-1x1 rounded-4 img-grid-box" style="background-image: url('img/lc.webp');"></div></div>
+            </div>
+          </div>
+          <div class="col-lg-5 ps-lg-5">
+            <h3 class="py-4 border-top border-dark fw-bold reveal-apple">Bridging Scientific Logic with Creative Media.</h3>
+            <p class="lead mb-5 reveal-apple">As a Biomedical Science undergraduate with a Software Engineering foundation, I lead digital initiatives to transform complex information into engaging visual narratives.</p>
+            <div class="social-grid mt-4">
+              <div class="row g-3">
+                <div class="col-6 col-md-4 reveal-apple">
+                  <a href="https://www.instagram.com/b0wskie" class="social-card">
+                    <div class="social-icon-wrapper"><img src="img/INSTAGRAM_ICON.gif" alt="Instagram"></div>
+                    <span>Instagram</span>
+                  </a>
+                </div>
+                <div class="col-6 col-md-4 reveal-apple">
+                  <a href="http://discordapp.com/users/952550208397525113" class="social-card">
+                    <div class="social-icon-wrapper"><img src="img/DISCORD_WHITE.gif" alt="Discord" class="discord-fix"></div>
+                    <span>Discord</span>
+                  </a>
+                </div>
+                <div class="col-6 col-md-4 reveal-apple">
+                  <a href="https://www.linkedin.com/in/fathih-pras/" class="social-card">
+                    <div class="social-icon-wrapper"><img src="img/LINKEDIN_gif.gif" alt="LinkedIn"></div>
+                    <span>LinkedIn</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid py-vh-5" id="gallery">
+      <div class="container">
+        <h2 class="display-6 fw-bold mb-5 py-2 border-bottom border-dark reveal-apple">Featured Work</h2>
+        <div class="gallery-grid-top mb-4">
+          <div class="gallery-item reveal-apple"><img src="img/foto 1.webp" alt="Work 1"></div>
+          <div class="gallery-item reveal-apple"><img src="img/foto 2.webp" alt="Work 2"></div>
+          <div class="gallery-item reveal-apple"><img src="img/foto 3.webp" alt="Work 3"></div>
+        </div>
+        <div class="gallery-grid-bottom mb-4">
+          <div class="gallery-item reveal-apple"><img src="img/foto 4.webp" alt="Work 4"></div>
+          <div class="gallery-item reveal-apple"><img src="img/foto 5.webp" alt="Work 5"></div>
+          <div class="gallery-item reveal-apple"><img src="img/foto 6.webp" alt="Work 6"></div>
+        </div>
+        <div class="gallery-grid-wide">
+          <div class="gallery-item reveal-apple"><img src="img/foto 7.webp" alt="Work 7"></div>
+          <div class="gallery-item reveal-apple"><img src="img/foto 8.webp" alt="Work 8"></div>
+          <div class="gallery-item reveal-apple"><img src="img/foto 9.webp" alt="Work 9"></div>
+        </div>
+        <div class="row mt-5">
+          <div class="col-12 text-center reveal-apple">
+            <p class="text-muted small mb-3">Want to see more of my work?</p>
+            <a href="https://drive.google.com/drive/folders/1HCvhls_K3K6KX1KBFlsaxC9D6_CwDGKC?usp=sharing" class="btn btn-outline-dark rounded-pill px-4 fw-bold">View Full Portfolio (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-white border-top mt-vh-5">
+    <div class="container py-vh-4">
+      <div class="row d-flex justify-content-between align-items-center">
+        <div class="col-lg-4 text-center text-lg-start">
+          <address class="text-secondary small">
+            <strong>Portofolio 2026.</strong><br>Sleman, Daerah Istimewa Yogyakarta<br>
+          </address>
+        </div>
+        <div class="col-lg-4 text-center text-lg-end mt-4 mt-lg-0">
+          <p class="small text-muted">© 2026 Muhammad Fathih Azka.P<br>
+          <span class="badge bg-dark">Biomedical Science Undergraduate</span></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox-overlay" id="lightbox"><img src="" alt="Zoomed"></div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script>
+    const header = document.querySelector(".navbar");
+    const progressLine = document.querySelector('.timeline-progress-line');
+    const timelineContainer = document.querySelector('.timeline-container');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = lightbox.querySelector('img');
+
+    // Scroll Effects
+    window.addEventListener('scroll', function() {
+      let scrollpos = window.scrollY;
+      if (scrollpos > 50) header.classList.add("scrolled");
+      else header.classList.remove("scrolled");
+
+      if (timelineContainer && progressLine) {
+        const rect = timelineContainer.getBoundingClientRect();
+        let progress = (window.innerHeight / 1.5 - rect.top) / rect.height * 100;
+        progressLine.style.height = Math.min(Math.max(progress, 0), 100) + "%";
+      }
+    });
+
+    // Gallery Lightbox
+    document.querySelectorAll('.gallery-item img').forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightbox.classList.add('active');
+      });
+    });
+    lightbox.addEventListener('click', () => lightbox.classList.remove('active'));
+
+    // DIRECTIONAL HERO REVEAL TRIGGER
+    window.addEventListener('load', () => {
+      // Urutan pemanggilan elemen (Staggered effect)
+      const heroSelectors = [
+        '.reveal-hero-photo', // Dari kanan
+        '.reveal-hero-name',  // Dari kiri
+        '.reveal-hero-bio',   // Dari bawah
+        '.reveal-hero-btn'    // Dari bawah
+      ];
+      
+      heroSelectors.forEach((selector, index) => {
+        setTimeout(() => {
+          const el = document.querySelector(selector);
+          if (el) el.classList.add('active');
+        }, 200 * index); // Jeda 0.2 detik tiap elemen biar sinematik
+      });
+    });
+
+    // SECTION REVEAL TRIGGER
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal-apple').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
